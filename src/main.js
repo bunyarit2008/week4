@@ -1,10 +1,13 @@
 import { Adminpage } from "./pages/admin";
 import { HomePage } from "./pages/home";
-
+import { About } from "./pages/about";
+import { Contact } from "./pages/contact";
 
 const routes = {
     '/': HomePage,
     '/admin': Adminpage,
+    '/about': About,
+    '/contact': Contact,
 };
 
 function render(){ 
