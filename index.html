@@ -1,18 +1,67 @@
+
 <!doctype html>
-<html>
+<html lang="th">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="/src/style.css" rel="stylesheet">
+  <title>My Website</title>
 </head>
-<body class="bg-slate-50">
-<nav class="flex gap-6 bg-slate-900 p-4 text-white">
-<a href="#/">หน้าแรก</a>
-<a href="#/admin">แอดมิน</a>
-<a href="#/about">เกี่ยวกับฉัน</a>
-<a href="#/contact">ติดต่อข้อมูล</a>
-</nav>
-<main id="app" class="p-6"></main>
-<script type="module" src="/src/main.js"></script>
+
+<body class="min-h-screen bg-slate-100 text-slate-800">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-slate-900 shadow-lg">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4">
+
+      <!-- Logo -->
+      <a href="#/" class="text-2xl font-bold tracking-wide text-white">
+        My<span class="text-blue-400">Website.</span>
+      </a>
+
+      <!-- Menu -->
+      <div class="flex flex-wrap items-center gap-2 sm:gap-4">
+
+        <a href="#/"
+          class="rounded-lg px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-600">
+          หน้าแรก
+        </a>
+
+        <a href="#/admin"
+          class="rounded-lg px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-600">
+          แอดมิน
+        </a>
+
+        <a href="#/about"
+          class="rounded-lg px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-600">
+          เกี่ยวกับฉัน
+        </a>
+
+        <a href="#/contact"
+          class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white shadow-md transition hover:bg-blue-500">
+          ติดต่อข้อมูล
+        </a>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="app" class="mx-auto min-h-[80vh] max-w-7xl p-6">
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-10 bg-slate-900 px-6 py-8 text-center text-slate-400">
+    <p class="text-sm">
+      © 2026 MyWebsite. All Rights Reserved.
+    </p>
+    <p class="mt-2 text-xs text-slate-500">
+      Designed with Tailwind CSS
+    </p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+
 </body>
 </html>
